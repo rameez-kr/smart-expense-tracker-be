@@ -8,10 +8,19 @@
 
   <ItemGroup>
     <Folder Include="Behaviors\" />
-    <Folder Include="Common\" />
-    <Folder Include="DTOs\" />
-    <Folder Include="Features\" />
+    <Folder Include="Features\Auth\Queries\" />
     <Folder Include="Mappings\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.1.0" />
+    <PackageReference Include="FluentValidation" Version="12.1.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.0" />
+    <PackageReference Include="MediatR" Version="13.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartExpenseTracker.Domain\SmartExpenseTracker.Domain.csproj" />
   </ItemGroup>
 
 </Project>
